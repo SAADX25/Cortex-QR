@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"G:\\\\Cortex QR\" -Recurse -Include \"*.tsx\",\"*.jsx\",\"*.css\",\"*.ts\")",
+      "Bash(Select-Object -First 30 FullName)"
+    ]
+  }
+}

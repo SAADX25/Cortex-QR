@@ -1,0 +1,146 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- ════════════════════════════════════════════════════════════════════
+         CORTEX QR STUDIO — EXECUTIVE BLUE DAYLIGHT THEME
+         Eye-Comfortable Blue-Slate Surfaces · Rich Cortex Blue Prestige
+         High Contrast Typography & Crisp Blue-Tinted Borders
+    ════════════════════════════════════════════════════════════════════ -->
+
+    <!-- Surfaces (Layered Cool Sapphire-Slate Mist — Zero Washed-Out Grey!) -->
+    <SolidColorBrush x:Key="SurfaceBrush"          Color="#D9E5F5"/>
+    <SolidColorBrush x:Key="Surface0Brush"         Color="#D9E5F5"/>
+    <SolidColorBrush x:Key="Surface1Brush"         Color="#EAF1FC"/>
+    <SolidColorBrush x:Key="Surface2Brush"         Color="#E2ECF9"/>
+    <SolidColorBrush x:Key="Surface3Brush"         Color="#D2E2F7"/>
+    <SolidColorBrush x:Key="Surface4Brush"         Color="#BFD6F4"/>
+    <SolidColorBrush x:Key="Surface5Brush"         Color="#A9C7EE"/>
+
+    <!-- Card & Input Surfaces -->
+    <SolidColorBrush x:Key="CardBackgroundBrush"   Color="#F7FAFF"/>
+    <SolidColorBrush x:Key="CardElevatedBrush"     Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="InputBackgroundBrush"  Color="#EEF4FD"/>
+    <SolidColorBrush x:Key="InputFocusedBrush"     Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="ToastBackgroundBrush"  Color="#F5F9FF"/>
+    <SolidColorBrush x:Key="DialogOverlayBrush"    Color="#780B1D3A"/>
+
+    <!-- Adaptive Stage Surfaces (Light Blue Studio) -->
+    <SolidColorBrush x:Key="StageCardBrush"        Color="#F8FBFF"/>
+    <SolidColorBrush x:Key="StageCardBorderBrush"  Color="#A8C4E8"/>
+    <SolidColorBrush x:Key="StagePillBrush"        Color="#F2F7FF"/>
+    <SolidColorBrush x:Key="StagePillBorderBrush"  Color="#A9C4E8"/>
+    <SolidColorBrush x:Key="StageHudBrush"         Color="#F2F4F9FF"/>
+
+    <!-- Borders (Crisp Blue-Slate Definition — Clearly Visible!) -->
+    <SolidColorBrush x:Key="BorderSubtleBrush"     Color="#B5CBE8"/>
+    <SolidColorBrush x:Key="BorderMidBrush"        Color="#8DB0DE"/>
+    <SolidColorBrush x:Key="BorderHoverBrush"      Color="#3B82F6"/>
+    <SolidColorBrush x:Key="BorderGlowBrush"       Color="#0066FF"/>
+
+    <!-- Brand Accents (Signature Rich Cortex Electric Blue) -->
+    <SolidColorBrush x:Key="AccentBrush"           Color="#0066FF"/>
+    <SolidColorBrush x:Key="AccentDimBrush"        Color="#0047B3"/>
+    <SolidColorBrush x:Key="AccentHoverBrush"      Color="#0052CC"/>
+    <SolidColorBrush x:Key="AccentSubtleBrush"     Color="#D6E8FF"/>
+    <SolidColorBrush x:Key="AccentGlowBrush"       Color="#389BFF"/>
+    <SolidColorBrush x:Key="NavActiveBorderBrush"  Color="#7CB2F8"/>
+
+    <SolidColorBrush x:Key="CyanAccentBrush"       Color="#0277BD"/>
+    <SolidColorBrush x:Key="CyanSubtleBrush"       Color="#D4EEFC"/>
+
+    <!-- Navigation States (Rich Blue Prestige) -->
+    <SolidColorBrush x:Key="NavHoverBrush"         Color="#DCE9FA"/>
+    <SolidColorBrush x:Key="NavActiveBrush"        Color="#CFE3FC"/>
+    <SolidColorBrush x:Key="NavPressBrush"         Color="#BDD7FA"/>
+
+    <!-- Text Hierarchy (Deep Executive Cortex Navy — Crisp & Restful) -->
+    <SolidColorBrush x:Key="TextPrimaryBrush"      Color="#0B1F42"/>
+    <SolidColorBrush x:Key="TextSecondaryBrush"    Color="#29456E"/>
+    <SolidColorBrush x:Key="TextMutedBrush"        Color="#4A6894"/>
+    <SolidColorBrush x:Key="TextPlaceholderBrush"  Color="#5D7BA6"/>
+
+    <!-- Scrollbar (Blue-Tinted Precision Thumb) -->
+    <SolidColorBrush x:Key="ScrollTrackBrush"      Color="#CEDEF3"/>
+    <SolidColorBrush x:Key="ScrollThumbBrush"      Color="#84A8D9"/>
+    <SolidColorBrush x:Key="ScrollThumbHoverBrush" Color="#3B7DDD"/>
+
+    <!-- Semantic Status (Crisp High-Legibility Badges) -->
+    <SolidColorBrush x:Key="SuccessBrush"          Color="#047857"/>
+    <SolidColorBrush x:Key="SuccessSubtleBrush"    Color="#DEF7EC"/>
+    <SolidColorBrush x:Key="SuccessBorderBrush"    Color="#6ED4AE"/>
+    <SolidColorBrush x:Key="WarningBrush"          Color="#B45309"/>
+    <SolidColorBrush x:Key="WarningSubtleBrush"    Color="#FEF3C7"/>
+    <SolidColorBrush x:Key="WarningBorderBrush"    Color="#F5B942"/>
+    <SolidColorBrush x:Key="DangerBrush"           Color="#BE123C"/>
+    <SolidColorBrush x:Key="DangerSubtleBrush"     Color="#FFE4E8"/>
+    <SolidColorBrush x:Key="DangerBorderBrush"     Color="#F48AA0"/>
+
+    <!-- Material Design Compatibility Overrides -->
+    <SolidColorBrush x:Key="PrimaryHueMidBrush"             Color="#0066FF"/>
+    <SolidColorBrush x:Key="PrimaryHueLightBrush"           Color="#389BFF"/>
+    <SolidColorBrush x:Key="PrimaryHueLightForegroundBrush" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="MaterialDesignBodyLight"        Color="#29456E"/>
+    <SolidColorBrush x:Key="MaterialDesignBody"             Color="#0B1F42"/>
+
+    <!-- Gradients (Bold Signature Cortex Blue Identity) -->
+    <LinearGradientBrush x:Key="AccentGradientBrush" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#0066FF" Offset="0"/>
+        <GradientStop Color="#1D4ED8" Offset="0.55"/>
+        <GradientStop Color="#0284C7" Offset="1"/>
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="AccentGradientHBrush" StartPoint="0,0.5" EndPoint="1,0.5">
+        <GradientStop Color="#0A74FF" Offset="0"/>
+        <GradientStop Color="#1D4ED8" Offset="1"/>
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="AccentGradientHoverHBrush" StartPoint="0,0.5" EndPoint="1,0.5">
+        <GradientStop Color="#005EE6" Offset="0"/>
+        <GradientStop Color="#1E40AF" Offset="1"/>
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="DangerGradientHBrush" StartPoint="0,0.5" EndPoint="1,0.5">
+        <GradientStop Color="#E11D48" Offset="0"/>
+        <GradientStop Color="#BE123C" Offset="1"/>
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="TopAccentLineBrush" StartPoint="0,0.5" EndPoint="1,0.5">
+        <GradientStop Color="#3B82F6" Offset="0"/>
+        <GradientStop Color="#0066FF" Offset="0.5"/>
+        <GradientStop Color="#06B6D4" Offset="1"/>
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="DividerGradientBrush" StartPoint="0,0.5" EndPoint="1,0.5">
+        <GradientStop Color="Transparent" Offset="0"/>
+        <GradientStop Color="#9AB9E2" Offset="0.5"/>
+        <GradientStop Color="Transparent" Offset="1"/>
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="PreviewCanvasBrush" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#DCE8F8" Offset="0"/>
+        <GradientStop Color="#CEDFF5" Offset="1"/>
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="PreviewInvertCanvasBrush" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#0A1120" Offset="0"/>
+        <GradientStop Color="#121E36" Offset="1"/>
+    </LinearGradientBrush>
+
+    <DrawingBrush x:Key="PreviewDotGridBrush" TileMode="Tile" Viewport="0,0,22,22" ViewportUnits="Absolute">
+        <DrawingBrush.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="#DBE7F7">
+                    <GeometryDrawing.Geometry>
+                        <RectangleGeometry Rect="0,0,22,22"/>
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="#9FBCE3">
+                    <GeometryDrawing.Geometry>
+                        <EllipseGeometry Center="11,11" RadiusX="1.2" RadiusY="1.2"/>
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+            </DrawingGroup>
+        </DrawingBrush.Drawing>
+    </DrawingBrush>
+
+</ResourceDictionary>
